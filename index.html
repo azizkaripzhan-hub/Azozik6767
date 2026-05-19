@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            font-size: 16px;
+            background-color: white;
+            color: black;
+        }
+        header {
+            background-color: blue;
+            color: white;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        header h1 {
+            font-size: 24px;
+            font-style: italic;
+        }
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+        main {
+            width: 700px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .kartinka {
+            float: left;
+            width: 300px;
+            height: auto;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        .ramka {
+            border-width: 1px;
+            border-style: solid;
+            border-color: gray;
+            border-radius: 5px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            padding-left: 20px;
+            padding-right: 20px;
+            margin-top: 20px;
+            clear: both;
+        }
+        input {
+            padding-top: 5px;
+            padding-bottom: 5px;
+            padding-left: 5px;
+            padding-right: 5px;
+            border-radius: 4px;
+            border-width: 1px;
+            border-style: solid;
+            border-color: gray;
+        }
+        button {
+            padding-top: 5px;
+            padding-bottom: 5px;
+            padding-left: 5px;
+            padding-right: 5px;
+            border-radius: 4px;
+            border-width: 1px;
+            border-style: solid;
+            border-color: gray;
+        }
+        #text-privet {
+            display: none;
+        }
+        table {
+            border-width: 1px;
+            border-style: solid;
+            border-color: black;
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th {
+            border-width: 1px;
+            border-style: solid;
+            border-color: black;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: lightblue;
+        }
+        td {
+            border-width: 1px;
+            border-style: solid;
+            border-color: black;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            margin-top: 40px;
+        }
+        .temno {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Portfolio</h1>
+        <nav>
+            <a href="#baza1">About</a>
+            <a href="#baza2">Tools</a>
+            <a href="#baza3">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="baza1">
+            <h2>About Me</h2>
+            <p>Welcome to my final exam project. I learning HTML, CSS, and JS.</p>
+            <img src="https://uploads.onecompiler.io/44pnqfb4c/44pnpwrhy/1000033067.jpg" alt="Student" class="kartinka">
+        </section>
+
+        <section id="baza2" class="ramka">
+            <h3>Interactive Tools</h3>
+            <p>Enter your name:</p>
+            <input type="text" id="vvod" placeholder="Type here...">
+            <button onclick="knopka1()">Greet Me!</button>
+            
+            <h4 id="text-privet"></h4>
+
+            <hr>
+            <p>Try the theme switcher:</p>
+            <button onclick="knopka2()">Toggle Dark/Light Mode</button>
+        </section>
+
+        <section id="baza3">
+            <h2>Contact Me</h2>
+            <input type="email" placeholder="Your Email">
+            <button>Send</button>
+        </section>
+
+<section id="baza4" style="margin-top: 30px;">
+            <h2>My School Schedule</h2>
+            <table>
+                <tr>
+                    <th>Урок</th>
+                    <th>Пн</th>
+                    <th>Вт</th>
+                    <th>Ср</th>
+                    <th>Чт</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Сын.сағ</td>
+                    <td>Алг</td>
+                    <td>Қ.Тар</td>
+                    <td>Алг</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Д.Тар</td>
+                    <td>Алг</td>
+                    <td>Қаз.әд</td>
+                    <td>Қаз.әд</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>ДШ</td>
+                    <td>Физ</td>
+                    <td>Алг</td>
+                    <td>Д.Тар</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>ДШ</td>
+                    <td>Хим</td>
+                    <td>Түр.т</td>
+                    <td>Ағыл.т</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Инф</td>
+                    <td>Орыс.т</td>
+                    <td>Орыс.т</td>
+                    <td>Инф</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Ағыл.т</td>
+                    <td>ДШ</td>
+                    <td>Ағыл.т</td>
+                    <td>Био</td>
+                </tr>
+                <tr>
+                    <td>Обед</td>
+                    <td>Обед</td>
+                    <td>Обед</td>
+                    <td>Обед</td>
+                    <td>Обед</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Геог</td>
+                    <td>Түр.т</td>
+                    <td>Ағыл.т</td>
+                    <td>Эссе</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Math</td>
+                    <td>Math</td>
+                    <td>Math</td>
+                    <td>Қ.Тар</td>
+                </tr>
+                <tr>
+                    <td>Чалка</td>
+                    <td>Чалка</td>
+                    <td>Чалка</td>
+                    <td>Чалка</td>
+                    <td>Чалка</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BIL Karagandy School Project</p>
+    </footer>
+
+    <script>
+        function knopka1() {
+            let imya = document.getElementById('vvod').value;
+            alert("Hello " + imya);
+            document.getElementById('text-privet').innerHTML = "Welcome, " + imya + "!";
+            document.getElementById('text-privet').style.display = "block";
+        }
+
+        function knopka2() {
+            document.body.classList.toggle('temno');
+        }
+    </script>
+
+</body>
+</html>
